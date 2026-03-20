@@ -31,4 +31,10 @@ dependencyResolutionManagement {
     }
 }
 
+includeBuild("../ComposeNativeWebview") {
+    dependencySubstitution {
+        substitute(module("io.github.kdroidfilter:webview-compose")).using(project(":webview-compose"))
+    }
+}
+
 include("kmp-maps:core", "kmp-maps:google-maps", ":sample")
